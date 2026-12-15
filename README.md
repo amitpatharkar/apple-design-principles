@@ -2,6 +2,8 @@
 
 An agent skill for designing and reviewing interfaces for Apple platforms (iOS, iPadOS, macOS, tvOS, iPhone Duo and games), based on Apple's Human Interface Guidelines.
 
+**Up to date as of December 2026**, based on the latest Human Interface Guidelines at that time.
+
 A detector script scans your project first, so only the guidance that applies gets loaded.
 
 ## Before and after
