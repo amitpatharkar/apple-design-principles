@@ -4,6 +4,19 @@ An agent skill for designing and reviewing interfaces for Apple platforms (iOS, 
 
 A detector script scans your project first, so only the guidance that applies gets loaded.
 
+## Before and after
+
+![The same app screen before and after applying the skill's rules](docs/before-after-screen.png)
+
+<details>
+<summary>More: a menu bar, buttons, a form, an alert, a tab bar and a segmented control</summary>
+
+![Components before and after applying the skill's rules](docs/before-after-components.png)
+
+</details>
+
+These are illustrative mockups drawn from the rules in this skill, not recorded agent output.
+
 ## What's inside
 
 - `SKILL.md`: the workflow (detect, design, review)
@@ -12,9 +25,13 @@ A detector script scans your project first, so only the guidance that applies ge
 
 Pages and sections only about watchOS or visionOS are out of scope.
 
-## Use it
+## Install
 
-Copy this folder into the skills directory of any AI coding agent that supports `SKILL.md` files. The reference files also work as plain documentation.
+```bash
+npx skills add amitpatharkar/apple-design-principles
+```
+
+Or copy this folder into the skills directory of any AI coding agent that supports `SKILL.md` files. The reference files also work as plain documentation.
 
 To run the detector yourself:
 
