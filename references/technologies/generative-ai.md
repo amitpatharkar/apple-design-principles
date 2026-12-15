@@ -1,0 +1,14 @@
+# Generative AI (updated 2026-06-08)
+
+Source: Apple Human Interface Guidelines (paraphrased).
+
+- Responsible AI: outputs vary with tiny input changes and unforeseen requests — design for inclusion, care, privacy.
+- Keep people in control: honor in-scope requests, handle sensitive content carefully, let people dismiss, revert or retry; clearly mark where AI is used.
+- Inclusive: models favor common data → bias; ask for needed personal attributes instead of inferring them; avoid stereotyped assumptions (gender, relationships); test with diverse people.
+- Use generative features only where they add clear value (time, communication, creativity); provide a good experience when unavailable or declined — a non-AI fallback where possible (AI can be complementary, e.g., optional generated emoji or summaries).
+- Transparency: disclose AI use; never pass AI off as human; follow regional disclosure rules; set expectations about capabilities and limits (short intro, curated starter suggestions, explain poor results).
+- Privacy: pick on-device models when possible (private, fast, offline); server models for heavier needs with local preprocessing, minimal sharing, and disclosure of what's sent/stored/used for training; ask permission before using personal data or usage data, use the minimum, allow opting out, explicit consent for storage/training, vet third parties, beware sensitive info in outputs, stricter rules for kids' apps; explain data use concisely.
+- Models/datasets: evaluate capabilities early; some models unavailable by device, network, battery (Foundation Models needs a compatible device with Apple Intelligence on); diverse, licensed, well-understood datasets; test for bias and misinformation.
+- Inputs: guide with diverse example inputs; mitigate hallucinations — say outputs can be wrong, scope requests tightly, avoid factual generation without verified data and avoid AI where errors could cause harm; confirm before irreversible or significant actions (don't automate deletion or purchases); follow model usage policies and local AI regulations.
+- Outputs: easy refine/revert (edit, undo, retry, adjust near results) and acknowledge when adjustments take effect; when blocked, explain and coach toward better requests (example prompts); test misuse, out-of-scope, vague, sensitive and adversarial prompts and set policies; avoid reproducing copyrighted content (protective base models, curated/pre-approved prompts, instructions not to mimic); design for latency (loading states or background generation) with specific progress messages describing what's happening and plain-language error recovery; consider offering several distinct results to choose from.
+- Improvement: update blocklists frequently, larger model upgrades with re-testing and prompt tuning; voluntary, unobtrusive feedback (thumbs up/down plus detailed option) acted on quickly; decouple model from UX so models can be swapped.

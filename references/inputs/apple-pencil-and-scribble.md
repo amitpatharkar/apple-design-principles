@@ -1,0 +1,11 @@
+# Apple Pencil and Scribble (iPadOS only)
+
+Source: Apple Human Interface Guidelines (paraphrased).
+
+- Support natural marking behaviors (e.g., writing in margins); let people choose Pencil vs finger — controls must respond to Pencil too (Scribble is Pencil-only); mark immediately on contact (no mode switch); use tilt (altitude), pressure, azimuth, barrel roll for expressive strokes — pressure for continuous properties like opacity/size; marks must appear directly under the tip; design for left- and right-handed use (controls not hidden by hands; allow repositioning).
+- Hover: preview what the touch will do (size/color) without changing continuously with height; never trigger actions on hover; preview mid-range dynamic values (not extremes); contextual menus near the tip (e.g., via squeeze or modifier key); hover previews for Pencil, not pointers.
+- Double tap: honor the system setting (eraser toggle, previous tool, color picker, nothing) or use it for mode changes if those don't apply; custom behaviors via an explicit opt-in control that shows the current mode (not on by default); never for content-modifying or destructive actions — only easily undone ones.
+- Squeeze (Pencil Pro; screen on, pencil not touching): single quick discrete action; show resulting UI near the tip; nondestructive and undoable; people may map squeeze to an App Shortcut instead.
+- Barrel roll (Pencil Pro): only to change marking (e.g., highlighter angle), not navigation or UI.
+- Scribble: works in all standard text inputs except password fields; custom fields shouldn't require a tap first; enable writing wherever text entry feels natural (e.g., blank space below a list to add items; UIIndirectScribbleInteraction); no autocompletion overlays while writing, hide placeholder once writing starts; keep the field stationary (delay moves/resizes until a pause); no autoscroll while writing/selecting; give enough room (enlarge before writing or during pauses, not during).
+- PencilKit: low-latency drawing, tool picker and ink palette; canvas colors adapt to Dark Mode — disable that when marking up existing content (PDFs, photos); in compact environments add undo/redo buttons (tool picker lacks them) and support three-finger undo/redo.
